@@ -1,4 +1,4 @@
-name: Android APK Build
+name:  APK Build
 
 on:
   workflow_dispatch:
@@ -7,7 +7,7 @@ on:
       - main
 
 permissions:
-  contents: read
+  contents: readAndroid
 
 jobs:
   build:
